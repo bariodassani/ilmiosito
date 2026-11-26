@@ -16,7 +16,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="icon" href="images/favicon.ico">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="stylesheet" href="css/style.css">
@@ -37,9 +37,12 @@
   </header>
 
   <main id="main-content">
-    <section class="contact-section animate-on-scroll" aria-label="Contatti">
+    <div class="page-head">
       <h1>Scrivimi</h1>
-      <p>A disposizione:</p>
+      <p class="page-intro">A disposizione:</p>
+    </div>
+
+    <section class="contact-section" aria-label="Contatti">
 
       <ul class="contact-list" role="list">
         <li>
@@ -70,14 +73,6 @@
     </div>
   </footer>
 
-  <script>
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); }
-      });
-    }, { threshold: 0.1 });
-    document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
-  </script>
   <script data-goatcounter="https://dariobassani.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </body>

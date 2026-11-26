@@ -23,7 +23,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="icon" href="images/favicon.ico">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="stylesheet" href="css/style.css">
@@ -69,13 +69,17 @@
 
   <main class="home" id="main-content">
     <!-- Fascia 1 - Presentazione: chi sono, per chi ho lavorato, come contattarmi -->
-    <section class="band band--white band--hero" aria-label="Presentazione">
+    <section class="band band--hero" aria-label="Presentazione">
       <div class="band__inner hero">
         <div class="hero__image">
           <img src="images/foto-autore-web.jpg" alt="Ritratto di Dario Bassani, foto di Eunice Brovida" loading="eager" width="1333" height="2000">
+          <img src="images/foto-autore-scontornata.avif" alt="" class="hero__figure" aria-hidden="true" loading="eager" width="1333" height="2000">
         </div>
         <div class="hero__text">
-          <h1 class="hero__tagline">Ciao, sono Dario: di mestiere leggo, scrivo, parlo negli schermi e in pubblico. Per fare tutte queste cose passo parecchio tempo su internet.</h1>
+          <div class="hero__intro">
+            <h1 class="hero__hello">Ciao, sono Dario</h1>
+            <p class="hero__tagline">Di mestiere leggo, scrivo, parlo negli schermi e in pubblico. Per fare tutte queste cose passo parecchio tempo su internet.</p>
+          </div>
           <p class="band__description">
             Sono il responsabile editoriale di <a href="https://lucysuimondi.com" target="_blank" rel="noopener">Lucy sui mondi</a>, dove scrivo, edito e curo podcast e format video di approfondimento e dibattito. Su Substack curo <a href="https://treguanewsletter.substack.com" target="_blank" rel="noopener">Tregua</a>, la mia newsletter indipendente. Il mio primo libro è <a href="libro.html"><i>Giocare alla guerra</i></a> (nottetempo, 2026).
           </p>
@@ -94,7 +98,7 @@
     </section>
 
     <!-- Fascia 2 - Libro -->
-    <section class="band band--beige animate-on-scroll" aria-label="Il libro">
+    <section class="band band--book" aria-label="Il libro">
       <div class="band__inner band__split">
         <div class="band__image">
           <a href="libro.html">
@@ -102,56 +106,52 @@
           </a>
         </div>
         <div class="band__text">
-          <p class="band__kicker">Il mio primo libro</p>
+          <p class="band__meta">Il mio primo libro, nottetempo 2026</p>
           <h2 class="band__title">Giocare alla guerra</h2>
           <p class="band__subtitle">Come l'industria ludica militarizza le nostre menti</p>
-          <p class="band__meta">nottetempo, 29 maggio 2026</p>
           <p class="band__blurb">Dai giochi militari ottocenteschi a Call of Duty, dai droni pilotati da videogiocatori alle intelligenze artificiali usate a Gaza: come il mondo ludico addestra alla logica del conflitto.</p>
           <div class="band__buttons">
-            <a href="libro.html" class="btn">di che cosa parla di preciso?</a>
+            <a href="libro.html" class="btn">Di che cosa parla, di preciso</a>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Fascia 3 - Ultime pubblicazioni (aggiornare insieme a pubblicazioni.html) -->
-    <section class="band band--white animate-on-scroll" aria-labelledby="latest-title">
+    <section class="band band--white" aria-labelledby="latest-title">
       <div class="band__inner latest">
         <h2 class="section-title" id="latest-title">Ultime cose che ho pubblicato</h2>
         <ul class="latest__list" role="list">
           <li>
-            <span class="publication-type">Video</span>
+            <p class="latest__where"><span>Video</span>Lucy sui mondi</p>
             <a href="https://www.youtube.com/watch?v=Boxl8NrDCko" target="_blank" rel="noopener" class="latest__title">Come si dimostra un genocidio? Intervista a Eyal Weizman</a>
-            <span class="publication-venue">Lucy sui mondi</span>
           </li>
           <li>
-            <span class="publication-type">Articolo</span>
+            <p class="latest__where"><span>Articolo</span>ItalianiEuropei</p>
             <a href="https://www.italianieuropei.it/it/orizzonti/item/5098-%20100-come-la-guerra-%C3%A8-diventata-un-videogioco.html" target="_blank" rel="noopener" class="latest__title">+100. Come la guerra è diventata un videogioco</a>
-            <span class="publication-venue">ItalianiEuropei</span>
           </li>
           <li>
-            <span class="publication-type">Articolo</span>
+            <p class="latest__where"><span>Articolo</span>Lucy sui mondi</p>
             <a href="https://lucysuimondi.com/il-capitalismo-ha-armato-le-macchine-contro-di-noi/" target="_blank" rel="noopener" class="latest__title">Il capitalismo ha armato le macchine contro di noi</a>
-            <span class="publication-venue">Lucy sui mondi</span>
           </li>
           <li>
-            <span class="publication-type">Articolo</span>
+            <p class="latest__where"><span>Articolo</span>MEDUSA newsletter</p>
             <a href="https://substack.com/home/post/p-200273633" target="_blank" rel="noopener" class="latest__title">Monitorare. Come l'intelligence digitale militarizza le nostre camerette</a>
-            <span class="publication-venue">MEDUSA newsletter</span>
           </li>
         </ul>
-        <a href="pubblicazioni.html" class="latest__more">Vedi tutto quello che ho pubblicato →</a>
+        <a href="pubblicazioni.html" class="latest__more">Tutto quello che ho pubblicato</a>
       </div>
     </section>
 
     <!-- Fascia 4 - Newsletter -->
-    <section class="band band--white band--divided animate-on-scroll" aria-label="Newsletter Tregua">
-      <div class="band__inner band__center">
-        <a href="https://treguanewsletter.substack.com/" target="_blank" rel="noopener" class="newsletter-brand" aria-label="Vai a Tregua su Substack">
-          <img src="images/tregua-logo.png" alt="" class="newsletter-icon" loading="lazy" width="140" height="140" aria-hidden="true">
-          <img src="images/tregua-wordmark.jpeg" alt="Tregua" class="newsletter-wordmark" loading="lazy" width="200" height="60">
-        </a>
-        <p class="band__description">Una newsletter su pace, guerra e tutto ciò che di strano ne deriva.</p>
+    <section class="band band--newsletter" aria-label="Newsletter Tregua">
+      <div class="band__inner newsletter">
+        <div>
+          <a href="https://treguanewsletter.substack.com/" target="_blank" rel="noopener" class="newsletter-brand" aria-label="Tregua su Substack">
+            <img src="images/tregua-wordmark.jpeg" alt="Tregua" class="newsletter-wordmark" loading="lazy" width="2441" height="895">
+          </a>
+          <p class="band__description">Una newsletter su pace, guerra e tutto ciò che di strano ne deriva.</p>
+        </div>
         <form action="https://treguanewsletter.substack.com/api/v1/free?nojs=true" method="post" class="newsletter-form" aria-label="Iscrizione a Tregua">
           <input type="hidden" name="first_url" value="https://treguanewsletter.substack.com/">
           <input type="hidden" name="first_referrer">
@@ -159,9 +159,9 @@
           <input type="hidden" name="current_referrer">
           <input type="hidden" name="referral_code">
           <input type="hidden" name="source" value="embed">
+          <label for="newsletter-email" class="newsletter-form__label">Ricevila via email, è gratis</label>
           <div class="newsletter-form__row">
-            <label for="newsletter-email" class="sr-only">Indirizzo email</label>
-            <input type="email" id="newsletter-email" name="email" placeholder="La tua email" required class="newsletter-form__input" autocomplete="email">
+            <input type="email" id="newsletter-email" name="email" placeholder="nome@esempio.it" required class="newsletter-form__input" autocomplete="email">
             <button type="submit" class="newsletter-form__btn">Iscriviti</button>
           </div>
         </form>
@@ -169,10 +169,12 @@
     </section>
 
     <!-- Fascia 5 - Contatti -->
-    <section class="band band--beige animate-on-scroll" aria-labelledby="contact-title">
-      <div class="band__inner band__center">
-        <h2 class="section-title" id="contact-title">Scrivimi</h2>
-        <p class="band__description">Per collaborazioni, presentazioni del libro, interviste o anche solo per dirmi ciao.</p>
+    <section class="band band--contact" aria-labelledby="contact-title">
+      <div class="band__inner contact">
+        <div>
+          <h2 class="section-title" id="contact-title">Scrivimi</h2>
+          <p class="band__description">Per collaborazioni, presentazioni del libro, interviste o anche solo per dirmi ciao.</p>
+        </div>
         <a href="mailto:dariobassani95@gmail.com" class="contact-email">dariobassani95@gmail.com</a>
       </div>
     </section>
@@ -191,18 +193,6 @@
     </div>
   </footer>
 
-  <script>
-    // Scroll animations
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-    document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
-  </script>
   <script data-goatcounter="https://dariobassani.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </body>

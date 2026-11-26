@@ -16,7 +16,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="icon" href="images/favicon.ico">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="stylesheet" href="css/style.css">
@@ -57,14 +57,15 @@
   </header>
 
   <main id="main-content">
-    <section class="about-section animate-on-scroll" aria-label="Biografia">
-<div class="about-text">
-        <h1>Chi sono</h1>
+    <div class="page-head">
+      <h1>Chi sono</h1>
+    </div>
+
+    <section class="prose" aria-label="Biografia">
         <p>Sono Dario Bassani, classe 1995. Faccio il responsabile editoriale di <a href="https://lucysuimondi.com" target="_blank" rel="noopener">Lucy sui mondi</a>, dove scrivo, edito e curo contenuti multimediali, da podcast come <a href="https://www.youtube.com/watch?v=DOrj3ozjTgI&list=PL9sgPxnbyalsmjqzW0csoymqx7xkK48KC&index=4" target="_blank" rel="noopener">Domande Prime</a> a video saggi come le <a href="https://www.youtube.com/watch?v=RuRx4QN_DDw&list=PL9sgPxnbyaluHk9Pki6IGIad0esRGhFoZ&index=9" target="_blank" rel="noopener">Lezioni</a>.</p>
         <p>Con l'agenzia creativa dieci04 ho lavorato come project editor alla strategia di contenuto del Salone Internazionale del Libro di Torino, Treccani, Editori Laterza e Lezioni di Storia Laterza.</p>
         <p>Ho scritto per cheFare, NOT, il Tascabile, l'Indice dei Libri del Mese. Su Substack curo <a href="https://treguanewsletter.substack.com" target="_blank" rel="noopener">Tregua</a>, una newsletter indipendente su pace, guerra e quel che di strano ne deriva.</p>
         <p>Il mio primo libro è <em>Giocare alla guerra. Come l'industria ludica militarizza le nostre menti</em> (nottetempo, 2026).</p>
-      </div>
     </section>
   </main>
 
@@ -81,14 +82,6 @@
     </div>
   </footer>
 
-  <script>
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); }
-      });
-    }, { threshold: 0.1 });
-    document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
-  </script>
   <script data-goatcounter="https://dariobassani.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </body>

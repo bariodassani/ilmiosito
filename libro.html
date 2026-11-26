@@ -26,7 +26,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="icon" href="images/favicon.ico">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="stylesheet" href="css/style.css">
@@ -125,12 +125,12 @@
       <img src="images/copertina.jpg" alt="Copertina di Giocare alla guerra di Dario Bassani" class="book-cover">
     </aside>
 
-    <section class="book-page animate-on-scroll" aria-label="Il libro">
+    <section class="book-page" aria-label="Il libro">
       <div class="book-info">
         <h1>Giocare alla guerra <span class="book-author">di Dario Bassani</span></h1>
         <p class="book-subtitle">Come l'industria ludica militarizza le nostre menti</p>
         <p class="book-meta">nottetempo, collana Cronache<br>Uscito il 29 maggio 2026</p>
-        <a href="https://www.amazon.it/Giocare-guerra-lindustria-ludica-militarizza/dp/B0GNP28PGS/" target="_blank" rel="noopener" class="btn">lo compri qua</a>
+        <a href="https://www.amazon.it/Giocare-guerra-lindustria-ludica-militarizza/dp/B0GNP28PGS/" target="_blank" rel="noopener" class="btn">Lo compri qua</a>
 
         <div class="book-description">
           <p>Oggi i nerd dominano i campi di battaglia e i joystick spesso e volentieri rimpiazzano i fucili. Ma come è nato il macabro intreccio di violenza e intrattenimento che accomuna le guerre contemporanee e i videogame?</p>
@@ -142,7 +142,7 @@
       </div>
     </section>
 
-    <section class="book-extra animate-on-scroll" aria-label="Rassegna stampa">
+    <section class="book-extra" aria-label="Rassegna stampa">
       <h2 class="book-extra__title">Ne hanno scritto e parlato</h2>
       <ul class="press-list">
         <li><a href="https://www.edizioninottetempo.it/media/productattach/l/a/la_rep_torino_bassani.pdf" target="_blank" rel="noopener" class="press-list__venue">la Repubblica Torino</a> Francesco Guglieri</li>
@@ -159,7 +159,7 @@
       </ul>
     </section>
 
-    <section class="book-extra animate-on-scroll" aria-labelledby="talks-title">
+    <section class="book-extra" aria-labelledby="talks-title">
       <h2 class="book-extra__title" id="talks-title">Ne ho anche parlato in pubblico</h2>
       <div class="talks-photos">
         <figure>
@@ -209,14 +209,6 @@
     </div>
   </footer>
 
-  <script>
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); }
-      });
-    }, { threshold: 0.1 });
-    document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
-  </script>
   <script data-goatcounter="https://dariobassani.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </body>
