@@ -266,13 +266,14 @@ main:not(.home) {
   grid-template-columns: minmax(0, 1fr);
 }
 
-/* L'ultima uscita apre l'elenco più in grande */
-.pub:first-child {
+/* Nella pagina pubblicazioni l'ultima uscita apre l'elenco più in grande;
+   in home le voci restano tutte uguali */
+.pubs--lead .pub:first-child {
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   padding: clamp(2rem, 4vw, 3rem) 0;
 }
 
-.pub:first-child .pub__title {
+.pubs--lead .pub:first-child .pub__title {
   font-size: clamp(1.8rem, 3vw, 2.4rem);
   line-height: 1.08;
   letter-spacing: -0.015em;
@@ -750,7 +751,7 @@ footer a {
   }
 
   .pub,
-  .pub:first-child {
+  .pubs--lead .pub:first-child {
     grid-template-columns: minmax(0, 1fr);
     row-gap: 1rem;
   }
