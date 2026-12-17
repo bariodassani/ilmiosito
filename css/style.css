@@ -172,6 +172,37 @@ nav {
   display: none;
 }
 
+/* Selettore di lingua: in fondo al menu su desktop,
+   accanto al nome (in alto a destra) su mobile */
+.nav-links {
+  margin-left: auto;
+}
+
+nav.has-title .lang-switch {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+  text-decoration: none;
+  margin-left: 0.75rem;
+  padding-left: 1.25rem;
+  border-left: 1px solid var(--ink-soft);
+}
+
+nav.has-title .lang-switch:hover {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--red);
+  text-decoration-thickness: 2px;
+}
+
+.quotes-note {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  color: var(--ink);
+  margin-bottom: 1.5rem;
+}
+
 /* ---------- Pagine interne ---------- */
 
 main {
@@ -223,6 +254,14 @@ main:not(.home) {
   line-height: 1.6;
   max-width: 34em;
   margin-bottom: 1.25rem;
+}
+
+.prose__photo {
+  display: block;
+  width: 100%;
+  max-width: 26rem;
+  height: auto;
+  margin-top: 2rem;
 }
 
 .btn {
@@ -732,6 +771,19 @@ footer a {
   .nav-links {
     flex-wrap: wrap;
     gap: 0.25rem 1.1rem;
+  }
+
+  nav .nav-links {
+    order: 3;
+    flex-basis: 100%;
+    margin-left: 0;
+  }
+
+  nav.has-title .lang-switch {
+    font-size: 0.85rem;
+    margin-left: auto;
+    padding-left: 0;
+    border-left: 0;
   }
 
   .nav-links a {
@@ -1288,6 +1340,10 @@ body.home-page {
   line-height: 1.5;
   max-width: 26em;
   margin: 0;
+}
+
+.home-page .contact .band__description + .band__description {
+  margin-top: 0.6rem;
 }
 
 .home-page .contact-email {
