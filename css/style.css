@@ -256,14 +256,6 @@ main:not(.home) {
   margin-bottom: 1.25rem;
 }
 
-.prose__photo {
-  display: block;
-  width: 100%;
-  max-width: 26rem;
-  height: auto;
-  margin-top: 2rem;
-}
-
 .btn {
   display: inline-block;
   font-family: var(--font-sans);
@@ -280,6 +272,107 @@ main:not(.home) {
 .btn:hover {
   background: var(--red);
   color: var(--white);
+}
+
+/* ---------- Chi sono ---------- */
+
+/* Il ritratto parte dall'altezza del titolo, scavalca la fascia grigia del titolo e
+   affianca la biografia: il quadro e la lampada stanno all'altezza del
+   titolo, la figura all'altezza del testo. La foto è sempre intera. */
+.about__portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.about__portrait figcaption,
+.lisca figcaption {
+  margin-top: 0.5rem;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 767px) {
+  /* A tutta larghezza, da bordo a bordo, tra biografia e "Che cosa so fare" */
+  .about__portrait {
+    margin: 2.5rem calc(50% - 50vw) 0;
+  }
+
+  .about__portrait figcaption {
+    padding: 0 var(--gutter);
+  }
+
+  .about + .book-extra {
+    border-top: 0;
+  }
+}
+
+@media (min-width: 768px) {
+  .about {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(300px, 40vw, 500px);
+    grid-template-rows: auto 1fr;
+    column-gap: clamp(2rem, 4.4vw, 3.5rem);
+  }
+
+  .about__portrait {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    margin-top: clamp(2.5rem, 6vw, 4.5rem);
+    position: relative;
+    z-index: 1;
+  }
+}
+
+.lisca {
+  max-width: 34rem;
+}
+
+.lisca img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.lisca__back {
+  margin-top: 2rem;
+}
+
+.skills {
+  list-style: none;
+  max-width: var(--measure);
+  border-top: 1px solid var(--rule);
+}
+
+.skills li {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  gap: 0.5rem 2rem;
+  align-items: baseline;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.skills p {
+  font-size: 1.2rem;
+  line-height: 1.55;
+}
+
+.skills p + p {
+  margin-top: 0.75rem;
+}
+
+.about__email {
+  font-size: clamp(1.3rem, 2.4vw, 1.75rem);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 768px) {
+  .skills li {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 /* ---------- Pubblicazioni ---------- */
